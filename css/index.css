@@ -1,0 +1,77 @@
+body{
+    background-image: url("https://img.freepik.com/premium-photo/skills-education-learning-personal-development-competency-business-concept_524876-490.jpg");
+    background-size:cover;
+    margin: 0;
+    height: 100vh;
+    padding-top:100px;
+   }
+.head{
+    font-size:70px;
+    text-align: center;
+    color: white;
+}
+.button-container {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    margin-left:100px;
+
+}
+
+.login-btn {
+    background-color: white;
+    color: #3408d5;
+    margin-left:20px;
+}
+
+.signup-btn {
+    background-color: white;
+    color: #3408d5;
+    margin-right:20px;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+}
+
+nav ul li a:hover {
+    color: #f4a261;
+}
+.about-section {
+    padding:10px;
+    background-color: #fff;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* Contact Section Styling */
+.contact-section {
+    padding:10px;
+    background-color: #fff;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.contact-section p {
+    font-size: 18px;
+}

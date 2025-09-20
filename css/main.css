@@ -1,0 +1,42 @@
+body{
+    background-image:url("https://st2.depositphotos.com/3954803/7056/i/450/depositphotos_70567447-stock-photo-blue-grunge-background.jpg");
+    background-size:cover;
+    padding-top:100px;
+}
+.head{
+    text-align:center;
+    font-size:40px;
+    color:white;
+}
+.para{
+    text-align:center;
+    font-size:25px;
+    color:white;
+}
+span{
+    font-size:70px;
+}
+.btn1{
+    color:blue;
+    font-weight:bold;
+    background-color:white;
+    height:100px;
+    width:400px;
+    border-radius:10px;
+    border-style:solid;
+    border-color:blue;
+    margin-top:70px;
+    margin-left:100px;
+    margin-right:100px;
+    font-size:40px;
+}
+.align{
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    align-items: center;
+}
+.btn1:hover{
+    background-color:blue;
+    color:white;
+}

@@ -1,0 +1,110 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Basic body and page styling */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #6e7a8f, #3b4a60); /* Beautiful gradient background */
+    color: #f4f4f4; /* Light text for contrast */
+    text-align: center;
+    padding: 20px;
+}
+
+/* Header styling */
+header {
+    margin-bottom: 40px;
+}
+
+h1 {
+    font-size: 48px; /* Larger heading for better impact */
+    color: #fff;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3); /* Subtle text shadow */
+    margin-bottom: 20px;
+}
+
+/* Profiles container */
+.profiles-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Auto adjusts columns based on screen size */
+    gap: 20px;
+    justify-content: center;
+    margin-top: 20px;
+    padding: 0 10px;
+}
+
+/* Profile card styling */
+.profile-card {
+    background-color: #fff;
+    border-radius: 10px; /* More rounded edges for a softer look */
+    padding: 25px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1); /* Deeper shadow for more depth */
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.profile-card:hover {
+    transform: translateY(-15px); /* Slight lift effect on hover */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); /* Increased shadow on hover */
+}
+
+.profile-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px; /* Matching rounded edges */
+    border: 3px solid #f4f4f4; /* Soft border around the image */
+}
+
+.profile-card h3 {
+    font-size: 26px;
+    margin-top: 15px;
+    color: #2c3e50; /* Dark text for headings */
+    font-weight: 600;
+}
+
+.profile-card p {
+    font-size: 15px;
+    color: #7f8c8d; /* Soft gray for text */
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 36px;
+    }
+
+    .profile-card {
+        padding: 20px;
+    }
+
+    .profile-card h3 {
+        font-size: 22px;
+    }
+
+    .profile-card p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    .profile-card {
+        padding: 15px;
+    }
+
+    .profile-card h3 {
+        font-size: 20px;
+    }
+
+    .profile-card p {
+        font-size: 13px;
+    }
+}

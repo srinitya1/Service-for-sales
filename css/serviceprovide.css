@@ -1,0 +1,58 @@
+body {
+    background-size:cover;
+    margin: 0;
+    height: 100vh;
+    padding-top:100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image:url("https://media.istockphoto.com/id/1399563888/vector/colorful-business-contact-and-service-concept.jpg?s=612x612&w=0&k=20&c=OdbfSdde_vMKuqfVDcFxxXbyytbCFGyvbAkU5yv8Kl0=");
+}
+.profile-container {
+    border: 1px solid white;
+    padding: 20px;
+    width: 400px;
+    background-color:rgb(100, 199, 228);
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 20px;
+    max-width: 20px;
+}
+
+input, textarea {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px white;
+    background-color: aliceblue;
+    border-radius: 4px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    width: 100%;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#editButton {
+    width: 90%;
+    background-color:#e19016;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+#saveButton {
+    background-color: #008CBA;
+    color: white;
+}

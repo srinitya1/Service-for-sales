@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<head>
+    <title>Skill Share</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#" id="about-link" onclick="showAbout()">About</a></li>  
+                <li><a href="#" id="contact-link" onclick="showContact()">Contact Us</a></li>  
+            </ul>
+        </nav>
+    </header>
+
+    <h1 class="head">Skill Share</h1>
+
+    <div class="button-container">
+        <button class="btn login-btn" onClick="page1button()">Login</button>
+        <button class="btn signup-btn" onClick="page2button()">Sign Up</button>
+    </div>
+
+    <section id="about" class="about-section" style="display:none;">
+        <h2>About Skill Share</h2>
+        <p>Skill Share is an innovative online platform designed to connect customers with skilled service providers. Whether you're looking for a plumber, electrician, web developer, or any other expert, Skill Share brings talented professionals and those in need together.
+            Skill Share is a marketplace where service providers can showcase their skills and connect with individuals or businesses seeking their expertise. Our platform enables customers to easily find qualified professionals in various fields, compare services, and make informed decisions based on the service provider's profile, ratings, and reviews.</p>
+    </section>
+
+    <section id="contact" class="contact-section" style="display:none;">
+        <h2>Contact Us</h2>
+        <p>If you have any questions, feel free to get in touch with us via email at <strong>skillshare@gmail.com</strong>.</p>
+    </section>
+
+    <script src="javascript/index.js"></script>
+
+</body>
+</html>

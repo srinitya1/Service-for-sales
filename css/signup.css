@@ -1,0 +1,36 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    background-size:cover;
+    background-image:url("https://img.freepik.com/free-vector/background-wave-minimalist-modern-style_483537-5220.jpg");
+}
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px; 
+}
+input {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #3713ad; 
+    color: white; 
+    border: none;
+    border-radius: 5px;
+}
+.head{
+    color:#3713ad;
+    text-align:center;
+    font-size:30px;
+}

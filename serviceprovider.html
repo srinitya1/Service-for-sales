@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<head>
+    <title>Service Provider Profile</title>
+    <link rel="stylesheet" href="css/serviceprovide.css"> 
+</head>
+<body>
+    <div class="profile-container">
+        <form id="profileForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" value="name" disabled>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" value="email"disabled>
+            
+            <label for="phone">Phone:</label>
+            <input type="text" id="phone" name="phone" value="number" disabled>
+
+            <label for="address">address:</label>
+            <input type="text" id="name" name="address" value="address" disabled>
+
+            <label for="Skills/Expertise">Skills/Expertise:</label>
+            <input type="text" id="name" name="Skills/Expertise" value="Describe specific skills or areas of expertise." disabled>
+
+            <label for="Experience">Experience:</label>
+            <input type="text" id="name" name="Experience" value="Years of experience or notable past projects." disabled>
+
+            <label for="Service Category">Service Category:</label>
+            <input type="text" id="name" name="Service Category" value="Type of services provided " disabled>
+
+            <label for="Service Description">Service Description:</label>
+            <input type="text" id="name" name="Service Description" value="Brief summary of services offered." disabled>  
+            
+            <label for="Availability">Availability:</label>
+            <input type="text" id="name" name="Availability" value="Days/times the provider is available.." disabled> 
+
+            <label for="Rates/Fees">Rates/Fees:</label>
+            <input type="text" id="name" name="Rates/Fees" value="Pricing information or hourly rate." disabled>
+            
+            <label for="bio">Bio:</label>
+            <textarea id="bio" name="bio" rows="4" value="bio." disabled></textarea>
+
+            <button type="button" id="editButton" onclick="toggleEdit()">Edit Profile</button>
+            <button type="submit" id="saveButton" style="display: none;">Save Changes</button>
+        </form>
+    </div>
+    
+    <script src="javascript/serviceprovider.js"></script> 
+</body>
+</html>
